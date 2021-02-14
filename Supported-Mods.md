@@ -4,3 +4,4 @@ To get a mod added into this list, please leave a comment [here](https://github.
 
 * [DumpsterDiving](https://www.gta5-mods.com/scripts/dumpsterdiving) by Lemon and Starman (3.0)
 * [GGO](https://www.gta5-mods.com/scripts/ggo) by Lemon (3.0)
+* [ColorCoded] (https://github.com/justalemon/ColorCoded) by Lemon
