@@ -6,3 +6,4 @@ To get a mod added into this list, please leave a comment [here](https://github.
 * [GGO](https://www.gta5-mods.com/scripts/ggo) by Lemon (3.0)
 * [ColorCoded](https://github.com/justalemon/ColorCoded) by Lemon
 * [FoodShops](https://www.gta5-mods.com/scripts/foodshops) by Lemon
+* [TuningShops](https://www.gta5-mods.com/scripts/tuningshops) by Lemon
